@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF417 বারকোড জেনারেটর</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>PDF417 বারকোড জেনারেটর</h1>
+        <p>যেকোনো টেক্সট বা ডেটা ইনপুট দিন এবং "জেনারেট করুন" বাটনে ক্লিক করুন।</p>
+
+        <input type="text" id="barcode-text" placeholder="এখানে টেক্সট লিখুন...">
+        <button id="generate-btn">জেনারেট করুন</button>
+        <button id="download-btn" style="display: none;">ডাউনলোড করুন (PNG)</button>
+
+        <div class="barcode-container">
+            <canvas id="barcode-canvas"></canvas>
+        </div>
+        
+        <p id="error-msg" class="error"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bwip-js@3.2.0/dist/bwip-js.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

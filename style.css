@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+#barcode-text {
+    width: calc(100% - 22px);
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+#generate-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#generate-btn:hover {
+    background-color: #0056b3;
+}
+
+.barcode-container {
+    margin-top: 25px;
+    min-height: 100px; /* ক্যানভাস লোড হওয়ার আগে জায়গা ধরে রাখার জন্য */
+}
+
+#barcode-canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+.error {
+    color: #d93025;
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* ... আগের CSS কোড ... */
+
+#download-btn {
+    background-color: #28a745; /* সবুজ রঙ */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-left: 10px; /* বাটনগুলোর মধ্যে একটু ফাঁকা জায়গা */
+}
+
+#download-btn:hover {
+    background-color: #218838;
+}
